@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+# Node
+node_modules/
+dist/
+# Secrets and local state
+.env
+*.pem
+*.key
+# Editors
+.vscode/
+.idea/
+.DS_Store
