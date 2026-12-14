@@ -11,3 +11,12 @@ def test_liveness():
 def test_course_validation():
     response = client.post("/api/v1/courses", json={"title": "x"})
     assert response.status_code == 422
+
+def test_course_creation():
+    response = client.post(
+        "/api/v1/courses",
+        json={"title": "GitHub Actions Fundamentals", "description": "Learn CI/CD workflows"},
+    )
+
+    assert response.status_code == 201
+    assert response.json()["title"] == "GitHub Actions Fundamentals"
